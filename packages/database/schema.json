@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "migrations": [
+    [
+      "CREATE TABLE meta(id INTEGER PRIMARY KEY CHECK(id=1), device TEXT NOT NULL UNIQUE, cursor INTEGER NOT NULL DEFAULT 0, synced TEXT)",
+      "CREATE TABLE records(id TEXT PRIMARY KEY, rev INTEGER NOT NULL DEFAULT 0, base TEXT, view TEXT NOT NULL, created TEXT NOT NULL, updated TEXT NOT NULL, confirmedUpdated TEXT)",
+      "CREATE TABLE outbox(n INTEGER PRIMARY KEY, id TEXT UNIQUE NOT NULL, entity TEXT NOT NULL REFERENCES records(id), resolution TEXT UNIQUE, body TEXT NOT NULL)",
+      "CREATE INDEX queue_entity ON outbox(entity,n)",
+      "CREATE TABLE conflicts(id TEXT PRIMARY KEY, entity TEXT NOT NULL, body TEXT NOT NULL)",
+      "CREATE TABLE sources(id TEXT PRIMARY KEY, body TEXT NOT NULL)",
+      "CREATE TABLE links(entity TEXT REFERENCES records(id), source TEXT REFERENCES sources(id), position INTEGER NOT NULL, PRIMARY KEY(entity,source))"
+    ],
+    ["CREATE TABLE dav_state (id TEXT PRIMARY KEY, body TEXT NOT NULL)"]
+  ],
+  "queries": {
+    "davState": "SELECT body FROM dav_state WHERE id=1",
+    "meta": "SELECT * FROM meta WHERE id=1",
+    "record": "SELECT * FROM records WHERE id=?",
+    "list": "SELECT id,rev,view,created,updated FROM records ORDER BY rowid DESC",
+    "queue": "SELECT body FROM outbox ORDER BY n",
+    "entityQueue": "SELECT body FROM outbox WHERE entity=? ORDER BY n",
+    "conflicts": "SELECT body FROM conflicts ORDER BY rowid",
+    "sources": "SELECT s.body FROM links l JOIN sources s ON s.id=l.source WHERE l.entity=? ORDER BY position"
+  },
+  "writes": {
+    "saveDavState": "INSERT OR REPLACE INTO dav_state(id,body) VALUES(1,?)",
+    "init": "INSERT OR IGNORE INTO meta(id,device) VALUES(1,?)",
+    "newRecord": "INSERT INTO records(id,rev,base,view,created,updated) VALUES(?,0,NULL,?,?,?)",
+    "base": "INSERT OR REPLACE INTO records(id,rev,base,view,created,updated,confirmedUpdated) VALUES(?,?,?,?,?,?,?)",
+    "view": "UPDATE records SET view=?,updated=? WHERE id=?",
+    "enqueue": "INSERT INTO outbox(id,entity,resolution,body) VALUES(?,?,?,?)",
+    "ack": "DELETE FROM outbox WHERE id=?",
+    "conflict": "INSERT OR REPLACE INTO conflicts VALUES(?,?,?)",
+    "cursor": "UPDATE meta SET cursor=? WHERE id=1",
+    "synced": "UPDATE meta SET synced=? WHERE id=1",
+    "unlink": "DELETE FROM links WHERE entity=?",
+    "source": "INSERT OR IGNORE INTO sources VALUES(?,?)",
+    "link": "INSERT INTO links VALUES(?,?,?)"
+  }
+}

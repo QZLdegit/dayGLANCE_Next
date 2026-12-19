@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="726" viewBox="0 0 1240 726" role="img" aria-labelledby="mock-title mock-desc">
+<title id="mock-title">事务详情与编辑</title>
+<desc id="mock-desc">Windows 详情侧栏和编辑状态。开始日期、截止时间、重要性、来源摘录和修改历史分开显示。</desc>
+<style>text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif}.time{font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1240" height="726" rx="0" fill="#F2F5F9" stroke="none" stroke-width="1" />
+<text x="32" y="41" font-size="25" font-weight="700" fill="#17263A" text-anchor="start">事务详情与编辑</text>
+<text x="32" y="66" font-size="13" font-weight="400" fill="#475970" text-anchor="start">从待办行打开详情，关闭后返回原列表位置</text>
+<rect x="32" y="88" width="512" height="606" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<rect x="566" y="88" width="642" height="606" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<g transform="translate(32 88)">
+<text x="22" y="34" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">事务详情</text>
+<path transform="translate(470 18) scale(0.8333)" d="M6 6l12 12 M18 6L6 18" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 55L512 55" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="100" font-size="23" font-weight="700" fill="#17263A" text-anchor="start">提交物理实验报告</text>
+<rect x="22" y="115" width="62" height="24" rx="5" fill="#F8FAFD" stroke="none" stroke-width="1" />
+<text x="53.0" y="131" font-size="12" font-weight="600" fill="#475970" text-anchor="middle">未完成</text>
+<rect x="94" y="115" width="97" height="24" rx="5" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<text x="142.5" y="131" font-size="12" font-weight="600" fill="#325F97" text-anchor="middle">重要不紧急</text>
+<text x="22" y="173" font-size="13" font-weight="400" fill="#475970" text-anchor="start">开始日期</text>
+<text x="134" y="173" font-size="15" font-weight="600" fill="#17263A" text-anchor="start">2026年12月8日</text>
+<text x="22" y="207" font-size="13" font-weight="400" fill="#475970" text-anchor="start">截止时间</text>
+<text x="134" y="207" font-size="15" font-weight="600" fill="#17263A" text-anchor="start">2026年12月16日 22:00</text>
+<text x="22" y="241" font-size="13" font-weight="400" fill="#475970" text-anchor="start">重要性</text>
+<text x="134" y="241" font-size="15" font-weight="600" fill="#17263A" text-anchor="start">重要</text>
+<path d="M22 264L490 264" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="295" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">来源摘录</text>
+<rect x="22" y="310" width="468" height="86" rx="6" fill="#F8FAFD" stroke="#D7E1EB" stroke-width="1" />
+<text x="36" y="340" font-size="13" font-weight="400" fill="#475970" text-anchor="start">大学物理课程群</text>
+<text x="36" y="371" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">请于12月16日22:00前提交实验报告。</text>
+<text x="22" y="431" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">修改历史</text>
+<circle cx="28" cy="457" r="3" fill="#4878B5"/>
+<text x="42" y="462" font-size="13" font-weight="400" fill="#475970" text-anchor="start">12月8日 12:32 · 确认重要性</text>
+<circle cx="28" cy="484" r="3" fill="#4878B5"/>
+<text x="42" y="489" font-size="13" font-weight="400" fill="#475970" text-anchor="start">12月8日 12:30 · 从识别结果创建</text>
+<path d="M0 540L512 540" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="579" font-size="13" font-weight="600" fill="#973748" text-anchor="start">取消事务</text>
+<rect x="302" y="553" width="68" height="40" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="336.0" y="578.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">编辑</text>
+<rect x="382" y="553" width="108" height="40" rx="7" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<text x="436.0" y="578.0" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">标记完成</text>
+</g>
+<g transform="translate(566 88)">
+<text x="22" y="34" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">编辑待办</text>
+<path transform="translate(600 18) scale(0.8333)" d="M6 6l12 12 M18 6L6 18" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 55L642 55" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="90" font-size="13" font-weight="600" fill="#475970" text-anchor="start">标题</text>
+<rect x="22" y="100" width="598" height="39" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="34" y="125" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">提交物理实验报告</text>
+<text x="22" y="165" font-size="13" font-weight="600" fill="#475970" text-anchor="start">开始日期</text>
+<rect x="22" y="175" width="290" height="39" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="34" y="200" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">2026-12-08</text>
+<text x="330" y="165" font-size="13" font-weight="600" fill="#475970" text-anchor="start">截止类型</text>
+<rect x="330" y="175" width="290" height="39" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="342" y="200" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">日期和时间</text>
+<path transform="translate(595 186) scale(0.6667)" d="M6 9l6 6 6-6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="22" y="240" font-size="13" font-weight="600" fill="#475970" text-anchor="start">截止日期</text>
+<rect x="22" y="250" width="290" height="39" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="34" y="275" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">2026-12-16</text>
+<text x="330" y="240" font-size="13" font-weight="600" fill="#475970" text-anchor="start">截止时间</text>
+<rect x="330" y="250" width="290" height="39" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="342" y="275" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">22:00</text>
+<text x="22" y="315" font-size="13" font-weight="600" fill="#475970" text-anchor="start">重要性</text>
+<rect x="22" y="325" width="290" height="39" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="34" y="350" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">重要</text>
+<path transform="translate(287 336) scale(0.6667)" d="M6 9l6 6 6-6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="330" y="350" font-size="13" font-weight="400" fill="#475970" text-anchor="start">时区  Asia/Shanghai</text>
+<text x="22" y="393" font-size="13" font-weight="600" fill="#475970" text-anchor="start">备注（选填）</text>
+<rect x="22" y="403" width="598" height="111" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="34" y="432" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">整理实验数据并检查图表。</text>
+<path d="M0 540L642 540" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="446" y="553" width="70" height="40" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="481.0" y="578.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">取消</text>
+<rect x="528" y="553" width="92" height="40" rx="7" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<text x="574.0" y="578.0" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">保存</text>
+</g>
+</svg>

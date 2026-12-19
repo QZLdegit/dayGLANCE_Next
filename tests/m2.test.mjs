@@ -1,0 +1,51 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {makeTask,validate} from '../packages/core/model.ts';
+import {deadlineTime,priority} from '../packages/core/schedule.ts';
+import {Store} from '../packages/database/store.ts';
+import {openDatabase} from '../packages/database/node.mjs';
+
+test('M2 仅日期在语义时区次日零点到期，夏令时与 48 小时边界',()=>{
+ assert.equal(deadlineTime({precision:'date',value:'2026-12-11',zone:'Asia/Shanghai'}),Date.parse('2026-12-11T16:00:00Z'));
+ assert.equal(deadlineTime({precision:'date',value:'2026-03-08',zone:'America/New_York'}),Date.parse('2026-03-09T04:00:00Z'));
+ const now=Date.parse('2026-12-11T00:00:00Z');
+ const data=makeTask('无截止','2026-12-01',null,'');
+ assert.equal(priority(data,now).group,1);
+ assert.equal(priority({...data,importance:'not_important'},now).group,3);
+ assert.equal(priority({...data,due:{precision:'minute',value:'2026-12-13T00:00:00Z',zone:'UTC'}},now).group,0);
+ assert.equal(priority({...data,due:{precision:'unknown',raw:'以后'}},now).overdue,false);
+ assert.equal(priority({...data,due:{precision:'date',value:'2026-12-10',zone:'UTC'}},now).overdue,true);
+});
+
+test('M2 旧记录升级、描述编辑、完成恢复取消和 SQLite 重开不丢队列及来源',t=>{
+ const dir=mkdtempSync(join(tmpdir(),'dayglance-m2-')),path=join(dir,'data.sqlite');
+ let db=openDatabase(path),store=new Store(db);
+ t.after(()=>{db.close();rmSync(dir,{recursive:true,force:true});});
+ const legacy=makeTask('长期任务','2026-01-01',null,'合成来源原文');
+ const id=store.create(legacy);
+ store.edit(id,{description:'离线补充',importance:'not_important'});
+ store.edit(id,{status:'completed'});
+ const completed=store.items()[0].data.completedAt;
+ assert.ok(completed);
+ store.edit(id,{title:'已完成后的编辑',status:'completed'});
+ assert.equal(store.items()[0].data.completedAt,completed);
+ store.edit(id,{status:'pending'});
+ assert.equal(store.items()[0].data.completedAt,null);
+ store.edit(id,{status:'canceled'});
+ const queue=store.queue();
+ db.close();db=openDatabase(path);store=new Store(db);
+ assert.equal(store.items()[0].data.status,'canceled');
+ assert.equal(store.items()[0].data.description,'离线补充');
+ assert.equal(store.items()[0].data.due,null);
+ assert.deepEqual(store.sources(id),legacy.sources);
+ assert.deepEqual(store.queue(),queue);
+ store.edit(id,{status:'pending'});
+ assert.equal(store.items()[0].data.startDate,'2026-01-01');
+ const event={...legacy,kind:'event',title:'固定安排',location:'测试教室',start:'2026-12-11T01:00:00Z',end:'2026-12-11T02:00:00Z'};
+ store.create(event);
+ assert.throws(()=>validate({...event,end:event.start}));
+ assert.equal(store.items().length,2);
+});

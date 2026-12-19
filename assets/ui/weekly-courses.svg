@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="644" viewBox="0 0 1220 644" role="img" aria-labelledby="mock-title mock-desc">
+<title id="mock-title">基础周课表</title>
+<desc id="mock-desc">工作日视口示意，本学期固定课程按星期列出；所有课程、时段和地点均为虚构。</desc>
+<style>text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif}.time{font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1220" height="644" rx="0" fill="#F2F5F9" stroke="none" stroke-width="1" />
+<text x="32" y="41" font-size="25" font-weight="700" fill="#17263A" text-anchor="start">本学期课表</text>
+<text x="32" y="66" font-size="13" font-weight="400" fill="#475970" text-anchor="start">固定周课表 · 课程、时段和地点均为示例</text>
+<rect x="1017" y="32" width="171" height="40" rx="7" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<path transform="translate(1029 43.5) scale(0.7083)" d="M12 5v14 M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1053" y="57.0" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">初始化录入</text>
+<rect x="32" y="93" width="1156" height="503" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<g transform="translate(32 93)">
+<text x="22" y="36" font-size="17" font-weight="700" fill="#17263A" text-anchor="start">每周安排</text>
+<rect x="1009" y="13" width="125" height="36" rx="7" fill="#E8F0FB" stroke="#E8F0FB" stroke-width="1" />
+<path transform="translate(1021 22.5) scale(0.7083)" d="M12 5v14 M5 12h14" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1045" y="36.0" font-size="13" font-weight="600" fill="#325F97" text-anchor="start">添加课程</text>
+<path d="M0 60L1156 60" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="21" y="77" width="1114" height="46" rx="5" fill="#F8FAFD" stroke="none" stroke-width="1" />
+<text x="34" y="106" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">星期一</text>
+<rect x="33" y="139" width="197" height="94" rx="7" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<rect x="33" y="148" width="3" height="76" rx="1" fill="#4878B5" stroke="none" stroke-width="1" />
+<text x="47" y="163" font-size="13" font-weight="600" fill="#325F97" text-anchor="start" class="time">09:00–10:40</text>
+<text x="47" y="188" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">工程制图</text>
+<text x="47" y="211" font-size="13" font-weight="400" fill="#475970" text-anchor="start">教学楼 A101</text>
+<path d="M244 77L244 454" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="257" y="106" font-size="15" font-weight="700" fill="#325F97" text-anchor="start">星期二</text>
+<rect x="256" y="139" width="197" height="94" rx="7" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<rect x="256" y="148" width="3" height="76" rx="1" fill="#4878B5" stroke="none" stroke-width="1" />
+<text x="270" y="163" font-size="13" font-weight="600" fill="#325F97" text-anchor="start" class="time">08:30–10:10</text>
+<text x="270" y="188" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">高等数学</text>
+<text x="270" y="211" font-size="13" font-weight="400" fill="#475970" text-anchor="start">教学楼 A203</text>
+<rect x="256" y="250" width="197" height="94" rx="7" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<rect x="256" y="259" width="3" height="76" rx="1" fill="#4878B5" stroke="none" stroke-width="1" />
+<text x="270" y="274" font-size="13" font-weight="600" fill="#325F97" text-anchor="start" class="time">14:00–15:40</text>
+<text x="270" y="299" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">大学物理实验</text>
+<text x="270" y="322" font-size="13" font-weight="400" fill="#475970" text-anchor="start">实验楼 B201</text>
+<path d="M467 77L467 454" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="480" y="106" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">星期三</text>
+<rect x="479" y="139" width="197" height="94" rx="7" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<rect x="479" y="148" width="3" height="76" rx="1" fill="#4878B5" stroke="none" stroke-width="1" />
+<text x="493" y="163" font-size="13" font-weight="600" fill="#325F97" text-anchor="start" class="time">10:20–12:00</text>
+<text x="493" y="188" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">大学英语</text>
+<text x="493" y="211" font-size="13" font-weight="400" fill="#475970" text-anchor="start">教学楼 C104</text>
+<path d="M690 77L690 454" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="703" y="106" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">星期四</text>
+<text x="703" y="162" font-size="13" font-weight="400" fill="#475970" text-anchor="start">无课程</text>
+<path d="M913 77L913 454" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="926" y="106" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">星期五</text>
+<rect x="925" y="139" width="197" height="94" rx="7" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<rect x="925" y="148" width="3" height="76" rx="1" fill="#4878B5" stroke="none" stroke-width="1" />
+<text x="939" y="163" font-size="13" font-weight="600" fill="#325F97" text-anchor="start" class="time">14:00–15:40</text>
+<text x="939" y="188" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">计算机基础</text>
+<text x="939" y="211" font-size="13" font-weight="400" fill="#475970" text-anchor="start">实验楼 B303</text>
+<path d="M0 454L1156 454" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="483" font-size="13" font-weight="400" fill="#475970" text-anchor="start">当前显示周一至周五</text>
+<text x="1134" y="483" font-size="13" font-weight="600" fill="#325F97" text-anchor="end">周六 / 周日</text>
+</g>
+</svg>

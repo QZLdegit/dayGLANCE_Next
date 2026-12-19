@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="700" viewBox="0 0 1280 700" role="img" aria-labelledby="mock-title mock-desc">
+<title id="mock-title">通知导入与候选核对</title>
+<desc id="mock-desc">左侧是多图临时导入，右侧显示可单独编辑、选中或丢弃的候选，时间不明时标记待核实。</desc>
+<style>text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif}.time{font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1280" height="700" rx="0" fill="#F2F5F9" stroke="none" stroke-width="1" />
+<text x="32" y="41" font-size="25" font-weight="700" fill="#17263A" text-anchor="start">收件箱</text>
+<text x="32" y="66" font-size="13" font-weight="400" fill="#475970" text-anchor="start">多图联合识别 → 核对候选 → 保存选中项</text>
+<rect x="32" y="88" width="466" height="582" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<rect x="520" y="88" width="728" height="582" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<g transform="translate(32 88)">
+<text x="22" y="34" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">导入通知</text>
+<path transform="translate(424 18) scale(0.8333)" d="M6 6l12 12 M18 6L6 18" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 55L466 55" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="22" y="77" width="422" height="155" rx="8" fill="#F8FAFD" stroke="#74869A" stroke-width="1" stroke-dasharray="6 4"/>
+<path transform="translate(220 92) scale(1.0000)" d="M12 16V4 M7 9l5-5 5 5 M4 16v4h16v-4" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="233" y="140" font-size="17" font-weight="700" fill="#17263A" text-anchor="middle">拖入或粘贴截图</text>
+<rect x="180" y="158" width="106" height="34" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="233.0" y="180.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">选择图片</text>
+<text x="233" y="213" font-size="13" font-weight="400" fill="#475970" text-anchor="middle">支持多张截图联合识别</text>
+<text x="22" y="267" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">已选 2 张图片</text>
+<rect x="22" y="282" width="422" height="50" rx="6" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<rect x="31" y="289" width="36" height="36" rx="5" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<path transform="translate(40 298) scale(0.7500)" d="M3 4h18v16H3z M3 16l5-5 4 4 3-3 6 6 M16 8h1" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="311" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">实验报告通知.png</text>
+<rect x="369" y="291" width="64" height="32" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="401.0" y="312.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">移除</text>
+<rect x="22" y="342" width="422" height="50" rx="6" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<rect x="31" y="349" width="36" height="36" rx="5" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<path transform="translate(40 358) scale(0.7500)" d="M3 4h18v16H3z M3 16l5-5 4 4 3-3 6 6 M16 8h1" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="371" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">小组讨论通知.png</text>
+<rect x="369" y="351" width="64" height="32" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="401.0" y="372.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">移除</text>
+<text x="22" y="422" font-size="13" font-weight="400" fill="#475970" text-anchor="start">截图用于识别和核对，结束后清理应用内临时副本。</text>
+<text x="22" y="444" font-size="13" font-weight="400" fill="#475970" text-anchor="start">开始识别会将所选图片发送给已配置的 AI 服务。</text>
+<path d="M0 510L466 510" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="243" y="527" width="72" height="40" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="279.0" y="552.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">取消</text>
+<rect x="328" y="527" width="116" height="40" rx="7" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<text x="386.0" y="552.0" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">开始识别</text>
+</g>
+<g transform="translate(520 88)">
+<text x="22" y="34" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">核对识别结果</text>
+<path transform="translate(686 18) scale(0.8333)" d="M6 6l12 12 M18 6L6 18" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 55L728 55" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="87" font-size="15" font-weight="700" fill="#17263A" text-anchor="start">2 项候选</text>
+<rect x="588" y="66" width="118" height="35" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="647.0" y="88.5" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">查看本批图片</text>
+<rect x="22" y="113" width="684" height="173" rx="7" fill="#F8FAFD" stroke="#D7E1EB" stroke-width="1" />
+<rect x="37" y="129" width="17" height="17" rx="3" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<path transform="translate(38 130) scale(0.6250)" d="M5 12l4 4L19 6" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="65" y="144" font-size="17" font-weight="700" fill="#17263A" text-anchor="start">提交物理实验报告</text>
+<rect x="65" y="155" width="64" height="24" rx="5" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<text x="97.0" y="171" font-size="12" font-weight="600" fill="#325F97" text-anchor="middle">待办任务</text>
+<text x="65" y="204" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">截止时间    12月16日 22:00</text>
+<text x="305" y="204" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">重要性    重要</text>
+<text x="65" y="232" font-size="12" font-weight="400" fill="#475970" text-anchor="start">大学物理课程群 · 图片 1</text>
+<text x="65" y="258" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">请于12月16日22:00前提交实验报告。</text>
+<rect x="546" y="126" width="64" height="34" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="578.0" y="148.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">编辑</text>
+<rect x="620" y="126" width="64" height="34" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="652.0" y="148.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">丢弃</text>
+<rect x="22" y="300" width="684" height="173" rx="7" fill="#F8FAFD" stroke="#D7E1EB" stroke-width="1" />
+<rect x="37" y="316" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="65" y="331" font-size="17" font-weight="700" fill="#17263A" text-anchor="start">参加小组讨论</text>
+<rect x="65" y="342" width="64" height="24" rx="5" fill="#E8F4EF" stroke="none" stroke-width="1" />
+<text x="97.0" y="358" font-size="12" font-weight="600" fill="#27614D" text-anchor="middle">固定事件</text>
+<text x="65" y="391" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">发生时间</text>
+<rect x="137" y="374" width="62" height="24" rx="5" fill="#FFF2DD" stroke="none" stroke-width="1" />
+<text x="168.0" y="390" font-size="12" font-weight="600" fill="#754900" text-anchor="middle">待核实</text>
+<text x="214" y="391" font-size="13" font-weight="400" fill="#475970" text-anchor="start">缺少可靠的消息日期，请补充日期和时段。</text>
+<text x="65" y="419" font-size="12" font-weight="400" fill="#475970" text-anchor="start">小组群 · 图片 2</text>
+<text x="65" y="445" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">明天晚上进行小组讨论。</text>
+<rect x="546" y="313" width="64" height="34" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="578.0" y="335.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">编辑</text>
+<rect x="620" y="313" width="64" height="34" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="652.0" y="335.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">丢弃</text>
+<path d="M0 510L728 510" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="552" font-size="13" font-weight="400" fill="#475970" text-anchor="start">已选 1 项，保存后可继续核对剩余候选</text>
+<rect x="578" y="527" width="128" height="40" rx="7" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<text x="642.0" y="552.0" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">保存选中 1 项</text>
+</g>
+</svg>

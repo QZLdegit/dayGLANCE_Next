@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="570" viewBox="0 0 1240 570" role="img" aria-labelledby="mock-title mock-desc">
+<title id="mock-title">空状态、离线和识别失败</title>
+<desc id="mock-desc">三个局部示例分别展示安排为空、离线仍可录入、AI 识别失败后仍可重试。</desc>
+<style>text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif}.time{font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1240" height="570" rx="0" fill="#F2F5F9" stroke="none" stroke-width="1" />
+<text x="32" y="41" font-size="25" font-weight="700" fill="#17263A" text-anchor="start">空态与异常</text>
+<text x="32" y="66" font-size="13" font-weight="400" fill="#475970" text-anchor="start">界面继续显示可用数据和当前可采取的操作</text>
+<rect x="32" y="97" width="376" height="419" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<rect x="432" y="97" width="376" height="419" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<rect x="832" y="97" width="376" height="419" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<g transform="translate(32 97)">
+<text x="22" y="34" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">今日安排</text>
+<path transform="translate(334 18) scale(0.8333)" d="M4 6h16v15H4z M8 3v5 M16 3v5 M4 10h16 M9 15h6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 55L376 55" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="23" y="77" width="85" height="24" rx="5" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<text x="65.5" y="93" font-size="12" font-weight="600" fill="#325F97" text-anchor="middle">12月8日</text>
+<rect x="154" y="143" width="68" height="68" rx="12" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<path transform="translate(170 159) scale(1.5000)" d="M4 6h16v15H4z M8 3v5 M16 3v5 M4 10h16 M9 15h6" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="188" y="249" font-size="19" font-weight="700" fill="#17263A" text-anchor="middle">今天没有固定安排</text>
+<rect x="119" y="274" width="138" height="46" rx="7" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<path transform="translate(131 288.5) scale(0.7083)" d="M12 5v14 M5 12h14" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="155" y="302.0" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">新建固定事件</text>
+</g>
+<g transform="translate(432 97)">
+<text x="22" y="34" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">今日待办</text>
+<path transform="translate(334 18) scale(0.8333)" d="M8 4h12v17H4V4h4 M8 3h8v4H8z M8 13l2 2 5-5" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 55L376 55" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="20" y="78" width="336" height="75" rx="7" fill="#FFF2DD" stroke="none" stroke-width="1" />
+<text x="32" y="106" font-size="15" font-weight="700" fill="#754900" text-anchor="start">离线 · 待同步 2 项</text>
+<text x="32" y="132" font-size="13" font-weight="400" fill="#754900" text-anchor="start">本地已保存，联网后继续同步。</text>
+<rect x="25" y="181" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="56" y="195" font-size="16" font-weight="600" fill="#17263A" text-anchor="start">核对车辆检查清单</text>
+<text x="56" y="220" font-size="13" font-weight="400" fill="#475970" text-anchor="start">截止 今天 18:00</text>
+<path d="M20 244L356 244" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="20" y="265" width="124" height="46" rx="7" fill="#E8F0FB" stroke="#E8F0FB" stroke-width="1" />
+<path transform="translate(32 279.5) scale(0.7083)" d="M12 5v14 M5 12h14" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="293.0" font-size="13" font-weight="600" fill="#325F97" text-anchor="start">新建待办</text>
+</g>
+<g transform="translate(832 97)">
+<text x="22" y="34" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">导入通知</text>
+<path transform="translate(334 18) scale(0.8333)" d="M3 5h18v15H3z M3 14h5l2 2h4l2-2h5" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 55L376 55" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="20" y="78" width="336" height="108" rx="7" fill="#FCECEF" stroke="none" stroke-width="1" />
+<text x="32" y="107" font-size="16" font-weight="700" fill="#973748" text-anchor="start">无法连接 AI 服务</text>
+<text x="32" y="136" font-size="13" font-weight="400" fill="#973748" text-anchor="start">未保存事务。当前批次保留 2 张图片。</text>
+<text x="32" y="160" font-size="13" font-weight="400" fill="#973748" text-anchor="start">检查网络或 AI 服务设置后重试。</text>
+<rect x="20" y="210" width="95" height="46" rx="7" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<text x="67.5" y="238.0" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">重试识别</text>
+<rect x="128" y="210" width="111" height="46" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="183.5" y="238.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">手动录入</text>
+</g>
+</svg>

@@ -1,0 +1,63 @@
+{
+  "name": "dayglance-next",
+  "productName": "dayGLANCE Next",
+  "version": "0.5.5",
+  "description": "本地优先日程与待办",
+  "author": "dayGLANCE",
+  "private": true,
+  "type": "module",
+  "main": "apps/desktop/main.mjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "icons": "python scripts/make_icons.py",
+    "start": "npm run build && electron .",
+    "package:win": "npm run build && python scripts/make_icons.py && python scripts/package_windows.py && python scripts/archive_windows.py",
+    "package:android": "npm run build && python scripts/make_icons.py && python apps/android/build.py",
+    "test": "node --test tests/*.test.mjs poc/*.test.mjs",
+    "sync:serve": "node server/local.mjs serve",
+    "sync:pair": "node server/local.mjs pair",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "electron": "43.8.3",
+    "electron-builder": "26.15.7",
+    "esbuild": "0.27.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "typescript": "6.0.3"
+  },
+  "build": {
+    "appId": "org.dayglance.next.desktop",
+    "directories": {
+      "output": "dist/windows"
+    },
+    "files": [
+      "apps/desktop/main.mjs",
+      "apps/desktop/preload.cjs",
+      "build/app/**/*",
+      "build/icon.png",
+      "package.json",
+      "packages/database/node.mjs",
+      "packages/database/schema.json",
+      "apps/desktop/ai.mjs"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "include": "scripts/installer.nsh",
+      "allowElevation": false,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico"
+    },
+    "artifactName": "dayGLANCE-Next-${version}-M5-Setup.${ext}",
+    "electronDist": "node_modules/electron/dist"
+  }
+}

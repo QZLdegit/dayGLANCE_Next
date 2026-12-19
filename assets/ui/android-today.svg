@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="944" height="850" viewBox="0 0 944 850" role="img" aria-labelledby="mock-title mock-desc">
+<title id="mock-title">Android 今日安排与待办</title>
+<desc id="mock-desc">左右两个示例屏幕展示底部导航切换今日安排和待办。安排按时间排序，任务纵向分组。</desc>
+<style>text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif}.time{font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="944" height="850" rx="0" fill="#F2F5F9" stroke="none" stroke-width="1" />
+<text x="32" y="41" font-size="25" font-weight="700" fill="#17263A" text-anchor="start">Android</text>
+<text x="32" y="66" font-size="13" font-weight="400" fill="#475970" text-anchor="start">底部导航切换今日安排与待办</text>
+<g transform="translate(56 88)">
+<rect x="0" y="0" width="390" height="740" rx="24" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="20" y="27" font-size="14" font-weight="700" fill="#17263A" text-anchor="start">dayGLANCE</text>
+<text x="370" y="27" font-size="12" font-weight="600" fill="#325F97" text-anchor="end">在线 · 已同步</text>
+<text x="20" y="68" font-size="29" font-weight="700" fill="#17263A" text-anchor="start">12月8日</text>
+<text x="144" y="67" font-size="13" font-weight="400" fill="#475970" text-anchor="start">星期二</text>
+<rect x="259" y="37" width="111" height="48" rx="7" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<path transform="translate(271 52.5) scale(0.7083)" d="M12 16V4 M7 9l5-5 5 5 M4 16v4h16v-4" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="295" y="66.0" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">导入通知</text>
+<rect x="20" y="92" width="48" height="48" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<path transform="translate(35 107) scale(0.7500)" d="M15 6l-6 6 6 6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="76" y="92" width="48" height="48" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<path transform="translate(91 107) scale(0.7500)" d="M9 6l6 6-6 6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="132" y="92" width="57" height="48" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="160.5" y="121.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">今天</text>
+<rect x="243" y="92" width="127" height="48" rx="7" fill="#E8F0FB" stroke="#E8F0FB" stroke-width="1" />
+<path transform="translate(255 107.5) scale(0.7083)" d="M12 5v14 M5 12h14" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="279" y="121.0" font-size="13" font-weight="600" fill="#325F97" text-anchor="start">新建固定事件</text>
+<path d="M20 148L370 148" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="20" y="177" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">今日安排</text>
+<text x="370" y="177" font-size="13" font-weight="400" fill="#475970" text-anchor="end">3 项</text>
+<rect x="20" y="201" width="3" height="44" rx="1.5" fill="#325F97" stroke="none" stroke-width="1" />
+<text x="36" y="218" font-size="17" font-weight="700" fill="#17263A" text-anchor="start" class="time">08:30</text>
+<text x="36" y="239" font-size="13" font-weight="400" fill="#475970" text-anchor="start" class="time">10:10</text>
+<text x="104" y="218" font-size="16" font-weight="600" fill="#17263A" text-anchor="start">高等数学</text>
+<text x="104" y="239" font-size="13" font-weight="400" fill="#475970" text-anchor="start">教学楼 A203</text>
+<rect x="328" y="211" width="42" height="24" rx="5" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<text x="349.0" y="227" font-size="12" font-weight="600" fill="#325F97" text-anchor="middle">课程</text>
+<path d="M20 253L370 253" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="20" y="265" width="3" height="44" rx="1.5" fill="#325F97" stroke="none" stroke-width="1" />
+<text x="36" y="282" font-size="17" font-weight="700" fill="#17263A" text-anchor="start" class="time">14:00</text>
+<text x="36" y="303" font-size="13" font-weight="400" fill="#475970" text-anchor="start" class="time">15:40</text>
+<text x="104" y="282" font-size="16" font-weight="600" fill="#17263A" text-anchor="start">大学物理实验</text>
+<text x="104" y="303" font-size="13" font-weight="400" fill="#475970" text-anchor="start">实验楼 B201</text>
+<rect x="328" y="275" width="42" height="24" rx="5" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<text x="349.0" y="291" font-size="12" font-weight="600" fill="#325F97" text-anchor="middle">课程</text>
+<path d="M20 317L370 317" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="20" y="329" width="3" height="44" rx="1.5" fill="#27614D" stroke="none" stroke-width="1" />
+<text x="36" y="346" font-size="17" font-weight="700" fill="#17263A" text-anchor="start" class="time">19:30</text>
+<text x="36" y="367" font-size="13" font-weight="400" fill="#475970" text-anchor="start" class="time">20:30</text>
+<text x="104" y="346" font-size="16" font-weight="600" fill="#17263A" text-anchor="start">车队例会</text>
+<text x="104" y="367" font-size="13" font-weight="400" fill="#475970" text-anchor="start">车队工坊</text>
+<rect x="303" y="339" width="67" height="24" rx="5" fill="#E8F4EF" stroke="none" stroke-width="1" />
+<text x="336.5" y="355" font-size="12" font-weight="600" fill="#27614D" text-anchor="middle">固定事件</text>
+<path d="M20 381L370 381" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="20" y="408" width="126" height="48" rx="7" fill="#E8F0FB" stroke="#E8F0FB" stroke-width="1" />
+<path transform="translate(32 423.5) scale(0.7083)" d="M3 5h7l2 2 2-2h7v14h-7l-2 2-2-2H3z M12 7v14" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="437.0" font-size="13" font-weight="600" fill="#325F97" text-anchor="start">查看课表</text>
+<path d="M0 666L390 666" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="23" y="676" width="52" height="29" rx="14" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<path transform="translate(39 680) scale(0.8333)" d="M4 6h16v15H4z M8 3v5 M16 3v5 M4 10h16 M9 15h6" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="49" y="724" font-size="12" font-weight="700" fill="#325F97" text-anchor="middle">今日安排</text>
+<path transform="translate(136 680) scale(0.8333)" d="M8 4h12v17H4V4h4 M8 3h8v4H8z M8 13l2 2 5-5" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="724" font-size="12" font-weight="500" fill="#475970" text-anchor="middle">待办</text>
+<path transform="translate(233 680) scale(0.8333)" d="M3 5h18v15H3z M3 14h5l2 2h4l2-2h5" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="243" y="724" font-size="12" font-weight="500" fill="#475970" text-anchor="middle">收件箱</text>
+<path transform="translate(330 680) scale(0.8333)" d="M4 6h16 M4 12h16 M4 18h16 M8 3v6 M15 9v6 M10 15v6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="724" font-size="12" font-weight="500" fill="#475970" text-anchor="middle">设置</text>
+</g>
+<g transform="translate(498 88)">
+<rect x="0" y="0" width="390" height="740" rx="24" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="20" y="27" font-size="14" font-weight="700" fill="#17263A" text-anchor="start">dayGLANCE</text>
+<text x="370" y="27" font-size="12" font-weight="600" fill="#325F97" text-anchor="end">在线 · 已同步</text>
+<text x="20" y="68" font-size="29" font-weight="700" fill="#17263A" text-anchor="start">12月8日</text>
+<text x="144" y="67" font-size="13" font-weight="400" fill="#475970" text-anchor="start">星期二</text>
+<rect x="259" y="37" width="111" height="48" rx="7" fill="#325F97" stroke="#325F97" stroke-width="1" />
+<path transform="translate(271 52.5) scale(0.7083)" d="M12 16V4 M7 9l5-5 5 5 M4 16v4h16v-4" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="295" y="66.0" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">导入通知</text>
+<rect x="20" y="92" width="48" height="48" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<path transform="translate(35 107) scale(0.7500)" d="M15 6l-6 6 6 6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="76" y="92" width="48" height="48" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<path transform="translate(91 107) scale(0.7500)" d="M9 6l6 6-6 6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="132" y="92" width="57" height="48" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="160.5" y="121.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">今天</text>
+<rect x="243" y="92" width="127" height="48" rx="7" fill="#E8F0FB" stroke="#E8F0FB" stroke-width="1" />
+<path transform="translate(255 107.5) scale(0.7083)" d="M12 5v14 M5 12h14" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="279" y="121.0" font-size="13" font-weight="600" fill="#325F97" text-anchor="start">新建待办</text>
+<path d="M20 148L370 148" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="20" y="171" font-size="13" font-weight="400" fill="#475970" text-anchor="start">5 项未完成</text>
+<rect x="20" y="186" width="350" height="27" rx="5" fill="#FCECEF" stroke="none" stroke-width="1" />
+<text x="30" y="204" font-size="13" font-weight="700" fill="#973748" text-anchor="start">重要且紧急</text>
+<text x="358" y="204" font-size="12" font-weight="600" fill="#973748" text-anchor="end">1</text>
+<rect x="29" y="222" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="56" y="232" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">核对车辆检查清单</text>
+<text x="56" y="250" font-size="12" font-weight="400" fill="#475970" text-anchor="start" class="time">今天 18:00</text>
+<path d="M20 262L370 262" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="20" y="271" width="350" height="27" rx="5" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<text x="30" y="289" font-size="13" font-weight="700" fill="#325F97" text-anchor="start">重要不紧急</text>
+<text x="358" y="289" font-size="12" font-weight="600" fill="#325F97" text-anchor="end">2</text>
+<rect x="29" y="307" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="56" y="317" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">完成车队视频初剪</text>
+<text x="56" y="335" font-size="12" font-weight="400" fill="#475970" text-anchor="start" class="time">12月16日 20:00</text>
+<path d="M20 347L370 347" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="29" y="356" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="56" y="366" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">提交物理实验报告</text>
+<text x="56" y="384" font-size="12" font-weight="400" fill="#475970" text-anchor="start" class="time">12月16日 22:00</text>
+<path d="M20 396L370 396" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="20" y="405" width="350" height="27" rx="5" fill="#FFF2DD" stroke="none" stroke-width="1" />
+<text x="30" y="423" font-size="13" font-weight="700" fill="#754900" text-anchor="start">紧急不重要</text>
+<text x="358" y="423" font-size="12" font-weight="600" fill="#754900" text-anchor="end">1</text>
+<rect x="29" y="441" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="56" y="451" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">回复场地确认消息</text>
+<text x="56" y="469" font-size="12" font-weight="400" fill="#475970" text-anchor="start" class="time">今天 17:00</text>
+<path d="M20 481L370 481" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="20" y="490" width="350" height="27" rx="5" fill="#F8FAFD" stroke="none" stroke-width="1" />
+<text x="30" y="508" font-size="13" font-weight="700" fill="#475970" text-anchor="start">不重要不紧急</text>
+<text x="358" y="508" font-size="12" font-weight="600" fill="#475970" text-anchor="end">1</text>
+<rect x="29" y="526" width="17" height="17" rx="3" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="56" y="536" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">整理收藏资料</text>
+<text x="56" y="554" font-size="12" font-weight="400" fill="#475970" text-anchor="start" class="time">无截止时间</text>
+<path d="M20 566L370 566" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<path transform="translate(25 582) scale(0.6667)" d="M9 6l6 6-6 6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="595" font-size="13" font-weight="600" fill="#475970" text-anchor="start">已完成（1）</text>
+<text x="365" y="595" font-size="13" font-weight="600" fill="#325F97" text-anchor="end">查看历史</text>
+<path d="M0 666L390 666" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<path transform="translate(39 680) scale(0.8333)" d="M4 6h16v15H4z M8 3v5 M16 3v5 M4 10h16 M9 15h6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="49" y="724" font-size="12" font-weight="500" fill="#475970" text-anchor="middle">今日安排</text>
+<rect x="120" y="676" width="52" height="29" rx="14" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<path transform="translate(136 680) scale(0.8333)" d="M8 4h12v17H4V4h4 M8 3h8v4H8z M8 13l2 2 5-5" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="724" font-size="12" font-weight="700" fill="#325F97" text-anchor="middle">待办</text>
+<path transform="translate(233 680) scale(0.8333)" d="M3 5h18v15H3z M3 14h5l2 2h4l2-2h5" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="243" y="724" font-size="12" font-weight="500" fill="#475970" text-anchor="middle">收件箱</text>
+<path transform="translate(330 680) scale(0.8333)" d="M4 6h16 M4 12h16 M4 18h16 M8 3v6 M15 9v6 M10 15v6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="724" font-size="12" font-weight="500" fill="#475970" text-anchor="middle">设置</text>
+</g>
+</svg>

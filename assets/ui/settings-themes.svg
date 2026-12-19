@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1232" height="650" viewBox="0 0 1232 650" role="img" aria-labelledby="mock-title mock-desc">
+<title id="mock-title">设置和深浅主题</title>
+<desc id="mock-desc">左右使用相同的设置布局，跟随系统分别呈现浅色和深色。</desc>
+<style>text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif}.time{font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1232" height="650" rx="0" fill="#F2F5F9" stroke="none" stroke-width="1" />
+<text x="32" y="41" font-size="25" font-weight="700" fill="#17263A" text-anchor="start">设置</text>
+<text x="32" y="66" font-size="13" font-weight="400" fill="#475970" text-anchor="start">跟随系统 · 浅色与深色示例</text>
+<rect x="32" y="95" width="575" height="522" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<g transform="translate(32 95)">
+<rect x="20" y="18" width="32" height="32" rx="8" fill="#4878B5" stroke="none" stroke-width="1" />
+<path transform="translate(26 24) scale(0.8333)" d="M4 6h16v15H4z M8 3v5 M16 3v5 M4 10h16 M9 15h6" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="40" font-size="16" font-weight="700" fill="#17263A" text-anchor="start">dayGLANCE</text>
+<path d="M0 64L575 64" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="20" y="99" font-size="23" font-weight="700" fill="#17263A" text-anchor="start">设置</text>
+<path d="M175 113L175 486" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<rect x="14" y="119" width="147" height="39" rx="6" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<path transform="translate(25 129) scale(0.7500)" d="M4 6h16 M4 12h16 M4 18h16 M8 3v6 M15 9v6 M10 15v6" fill="none" stroke="#325F97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="144" font-size="13" font-weight="700" fill="#325F97" text-anchor="start">外观</text>
+<path transform="translate(25 173) scale(0.7500)" d="M3 5h18v15H3z M3 14h5l2 2h4l2-2h5" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="188" font-size="13" font-weight="500" fill="#475970" text-anchor="start">AI 服务</text>
+<path transform="translate(25 217) scale(0.7500)" d="M8 4h12v17H4V4h4 M8 3h8v4H8z M8 13l2 2 5-5" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="232" font-size="13" font-weight="500" fill="#475970" text-anchor="start">用户画像</text>
+<path transform="translate(25 261) scale(0.7500)" d="M20 10a8 8 0 0 0-14-4L3 9 M3 3v6h6 M4 14a8 8 0 0 0 14 4l3-3 M21 21v-6h-6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="276" font-size="13" font-weight="500" fill="#475970" text-anchor="start">同步与设备</text>
+<path transform="translate(25 305) scale(0.7500)" d="M4 6h16v15H4z M8 3v5 M16 3v5 M4 10h16 M9 15h6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="320" font-size="13" font-weight="500" fill="#475970" text-anchor="start">提醒</text>
+<path transform="translate(25 349) scale(0.7500)" d="M3 5h7l2 2 2-2h7v14h-7l-2 2-2-2H3z M12 7v14" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="364" font-size="13" font-weight="500" fill="#475970" text-anchor="start">数据管理</text>
+<text x="53" y="408" font-size="13" font-weight="500" fill="#475970" text-anchor="start">关于</text>
+<text x="197" y="141" font-size="19" font-weight="700" fill="#17263A" text-anchor="start">外观</text>
+<text x="197" y="179" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">主题</text>
+<rect x="197" y="191" width="355" height="43" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="210" y="218" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">跟随系统</text>
+<path transform="translate(520 203) scale(0.7500)" d="M6 9l6 6 6-6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="197" y="256" font-size="13" font-weight="400" fill="#475970" text-anchor="start">当前应用浅色主题</text>
+<text x="197" y="291" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">字体大小</text>
+<rect x="197" y="302" width="355" height="43" rx="6" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="210" y="329" font-size="14" font-weight="400" fill="#17263A" text-anchor="start">标准</text>
+<path transform="translate(520 314) scale(0.7500)" d="M6 9l6 6 6-6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="197" y="383" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">外观预览</text>
+<rect x="197" y="395" width="355" height="91" rx="7" fill="#F8FAFD" stroke="#D7E1EB" stroke-width="1" />
+<rect x="208" y="409" width="3" height="60" rx="1" fill="#4878B5" stroke="none" stroke-width="1" />
+<text x="225" y="427" font-size="16" font-weight="700" fill="#17263A" text-anchor="start">高等数学</text>
+<text x="225" y="453" font-size="13" font-weight="400" fill="#475970" text-anchor="start" class="time">08:30–10:10   教学楼 A203</text>
+<rect x="497" y="415" width="42" height="24" rx="5" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<text x="518.0" y="431" font-size="12" font-weight="600" fill="#325F97" text-anchor="middle">课程</text>
+</g>
+<g transform="translate(625 95)">
+<rect x="0" y="0" width="575" height="522" rx="12" fill="#192638" stroke="#34465D" stroke-width="1" />
+<rect x="20" y="18" width="32" height="32" rx="8" fill="#4878B5" stroke="none" stroke-width="1" />
+<path transform="translate(26 24) scale(0.8333)" d="M4 6h16v15H4z M8 3v5 M16 3v5 M4 10h16 M9 15h6" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="40" font-size="16" font-weight="700" fill="#EDF3FC" text-anchor="start">dayGLANCE</text>
+<path d="M0 64L575 64" fill="none" stroke="#34465D" stroke-width="1"/>
+<text x="20" y="99" font-size="23" font-weight="700" fill="#EDF3FC" text-anchor="start">设置</text>
+<path d="M175 113L175 486" fill="none" stroke="#34465D" stroke-width="1"/>
+<rect x="14" y="119" width="147" height="39" rx="6" fill="#243A57" stroke="none" stroke-width="1" />
+<path transform="translate(25 129) scale(0.7500)" d="M4 6h16 M4 12h16 M4 18h16 M8 3v6 M15 9v6 M10 15v6" fill="none" stroke="#A6C8F6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="144" font-size="13" font-weight="700" fill="#A6C8F6" text-anchor="start">外观</text>
+<path transform="translate(25 173) scale(0.7500)" d="M3 5h18v15H3z M3 14h5l2 2h4l2-2h5" fill="none" stroke="#B4C4D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="188" font-size="13" font-weight="500" fill="#B4C4D9" text-anchor="start">AI 服务</text>
+<path transform="translate(25 217) scale(0.7500)" d="M8 4h12v17H4V4h4 M8 3h8v4H8z M8 13l2 2 5-5" fill="none" stroke="#B4C4D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="232" font-size="13" font-weight="500" fill="#B4C4D9" text-anchor="start">用户画像</text>
+<path transform="translate(25 261) scale(0.7500)" d="M20 10a8 8 0 0 0-14-4L3 9 M3 3v6h6 M4 14a8 8 0 0 0 14 4l3-3 M21 21v-6h-6" fill="none" stroke="#B4C4D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="276" font-size="13" font-weight="500" fill="#B4C4D9" text-anchor="start">同步与设备</text>
+<path transform="translate(25 305) scale(0.7500)" d="M4 6h16v15H4z M8 3v5 M16 3v5 M4 10h16 M9 15h6" fill="none" stroke="#B4C4D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="320" font-size="13" font-weight="500" fill="#B4C4D9" text-anchor="start">提醒</text>
+<path transform="translate(25 349) scale(0.7500)" d="M3 5h7l2 2 2-2h7v14h-7l-2 2-2-2H3z M12 7v14" fill="none" stroke="#B4C4D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="53" y="364" font-size="13" font-weight="500" fill="#B4C4D9" text-anchor="start">数据管理</text>
+<text x="53" y="408" font-size="13" font-weight="500" fill="#B4C4D9" text-anchor="start">关于</text>
+<text x="197" y="141" font-size="19" font-weight="700" fill="#EDF3FC" text-anchor="start">外观</text>
+<text x="197" y="179" font-size="14" font-weight="600" fill="#EDF3FC" text-anchor="start">主题</text>
+<rect x="197" y="191" width="355" height="43" rx="6" fill="#192638" stroke="#8095AE" stroke-width="1" />
+<text x="210" y="218" font-size="14" font-weight="400" fill="#EDF3FC" text-anchor="start">跟随系统</text>
+<path transform="translate(520 203) scale(0.7500)" d="M6 9l6 6 6-6" fill="none" stroke="#B4C4D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="197" y="256" font-size="13" font-weight="400" fill="#B4C4D9" text-anchor="start">当前应用深色主题</text>
+<text x="197" y="291" font-size="14" font-weight="600" fill="#EDF3FC" text-anchor="start">字体大小</text>
+<rect x="197" y="302" width="355" height="43" rx="6" fill="#192638" stroke="#8095AE" stroke-width="1" />
+<text x="210" y="329" font-size="14" font-weight="400" fill="#EDF3FC" text-anchor="start">标准</text>
+<path transform="translate(520 314) scale(0.7500)" d="M6 9l6 6 6-6" fill="none" stroke="#B4C4D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="197" y="383" font-size="14" font-weight="600" fill="#EDF3FC" text-anchor="start">外观预览</text>
+<rect x="197" y="395" width="355" height="91" rx="7" fill="#152131" stroke="#34465D" stroke-width="1" />
+<rect x="208" y="409" width="3" height="60" rx="1" fill="#4878B5" stroke="none" stroke-width="1" />
+<text x="225" y="427" font-size="16" font-weight="700" fill="#EDF3FC" text-anchor="start">高等数学</text>
+<text x="225" y="453" font-size="13" font-weight="400" fill="#B4C4D9" text-anchor="start" class="time">08:30–10:10   教学楼 A203</text>
+<rect x="497" y="415" width="42" height="24" rx="5" fill="#243A57" stroke="none" stroke-width="1" />
+<text x="518.0" y="431" font-size="12" font-weight="600" fill="#A6C8F6" text-anchor="middle">课程</text>
+</g>
+</svg>

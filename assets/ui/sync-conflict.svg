@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1264" height="690" viewBox="0 0 1264 690" role="img" aria-labelledby="mock-title mock-desc">
+<title id="mock-title">同步与冲突处理</title>
+<desc id="mock-desc">截止时间冲突显示共同值和两端修改，选择持久化后同时锁定两个选项，过期时刷新。</desc>
+<style>text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Noto Sans SC",sans-serif}.time{font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1264" height="690" rx="0" fill="#F2F5F9" stroke="none" stroke-width="1" />
+<text x="32" y="41" font-size="25" font-weight="700" fill="#17263A" text-anchor="start">同步与设备</text>
+<text x="32" y="66" font-size="13" font-weight="400" fill="#475970" text-anchor="start">待处理冲突可从状态栏、Android 状态入口或此页打开</text>
+<rect x="32" y="86" width="1200" height="45" rx="7" fill="#FFF2DD" stroke="none" stroke-width="1" />
+<text x="47" y="114" font-size="14" font-weight="700" fill="#754900" text-anchor="start">本地已保存 · 待处理冲突 1 项</text>
+<rect x="32" y="150" width="591" height="479" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<g transform="translate(32 150)">
+<text x="22" y="34" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">截止时间存在冲突</text>
+<path transform="translate(549 18) scale(0.8333)" d="M6 6l12 12 M18 6L6 18" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 55L591 55" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="92" font-size="21" font-weight="700" fill="#17263A" text-anchor="start">提交物理实验报告</text>
+<text x="22" y="123" font-size="14" font-weight="400" fill="#475970" text-anchor="start">上次共同值    12月16日 22:00</text>
+<rect x="22" y="148" width="268" height="151" rx="7" fill="#F8FAFD" stroke="#D7E1EB" stroke-width="1" />
+<text x="36" y="175" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">Windows 的修改</text>
+<text x="36" y="208" font-size="21" font-weight="700" fill="#17263A" text-anchor="start" class="time">12月17日 22:00</text>
+<rect x="36" y="237" width="240" height="40" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="156.0" y="262.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">采用 12月17日 22:00</text>
+<rect x="300" y="148" width="268" height="151" rx="7" fill="#F8FAFD" stroke="#D7E1EB" stroke-width="1" />
+<text x="314" y="175" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">Android 的修改</text>
+<text x="314" y="208" font-size="21" font-weight="700" fill="#17263A" text-anchor="start" class="time">12月18日 22:00</text>
+<rect x="314" y="237" width="240" height="40" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="434.0" y="262.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">采用 12月18日 22:00</text>
+<rect x="22" y="322" width="547" height="66" rx="7" fill="#F8FAFD" stroke="none" stroke-width="1" />
+<text x="36" y="348" font-size="13" font-weight="700" fill="#475970" text-anchor="start">来源摘录</text>
+<text x="36" y="372" font-size="13" font-weight="400" fill="#17263A" text-anchor="start">大学物理课程群 · 请于12月16日22:00前提交实验报告。</text>
+<path d="M0 410L591 410" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="446" font-size="13" font-weight="400" fill="#475970" text-anchor="start">选择后将保存此冲突的处理结果</text>
+<rect x="468" y="422" width="101" height="40" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="518.5" y="447.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">稍后处理</text>
+</g>
+<rect x="641" y="150" width="591" height="479" rx="12" fill="#FFFFFF" stroke="#D7E1EB" stroke-width="1" />
+<g transform="translate(641 150)">
+<text x="22" y="34" font-size="18" font-weight="700" fill="#17263A" text-anchor="start">已选择，等待同步</text>
+<path transform="translate(549 18) scale(0.8333)" d="M6 6l12 12 M18 6L6 18" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 55L591 55" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="92" font-size="21" font-weight="700" fill="#17263A" text-anchor="start">提交物理实验报告</text>
+<text x="22" y="123" font-size="14" font-weight="400" fill="#475970" text-anchor="start">上次共同值    12月16日 22:00</text>
+<rect x="22" y="148" width="268" height="151" rx="7" fill="#E8F0FB" stroke="#4878B5" stroke-width="1" />
+<text x="36" y="175" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">Windows 的修改</text>
+<text x="36" y="208" font-size="21" font-weight="700" fill="#17263A" text-anchor="start" class="time">12月17日 22:00</text>
+<rect x="36" y="237" width="240" height="40" rx="7" fill="#F8FAFD" stroke="#D7E1EB" stroke-width="1" />
+<path transform="translate(48 248.5) scale(0.7083)" d="M5 12l4 4L19 6" fill="none" stroke="#475970" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="262.0" font-size="13" font-weight="600" fill="#475970" text-anchor="start">已选择此值</text>
+<rect x="300" y="148" width="268" height="151" rx="7" fill="#F8FAFD" stroke="#D7E1EB" stroke-width="1" />
+<text x="314" y="175" font-size="14" font-weight="600" fill="#17263A" text-anchor="start">Android 的修改</text>
+<text x="314" y="208" font-size="21" font-weight="700" fill="#17263A" text-anchor="start" class="time">12月18日 22:00</text>
+<rect x="314" y="237" width="240" height="40" rx="7" fill="#F8FAFD" stroke="#D7E1EB" stroke-width="1" />
+<text x="434.0" y="262.0" font-size="13" font-weight="600" fill="#475970" text-anchor="middle">已锁定</text>
+<rect x="22" y="322" width="547" height="66" rx="7" fill="#E8F0FB" stroke="none" stroke-width="1" />
+<text x="36" y="348" font-size="13" font-weight="700" fill="#325F97" text-anchor="start">选择已保存到本机。</text>
+<text x="36" y="372" font-size="13" font-weight="400" fill="#17263A" text-anchor="start">网络恢复后提交结果。同步完成前，两个选项均已锁定。</text>
+<path d="M0 410L591 410" fill="none" stroke="#D7E1EB" stroke-width="1"/>
+<text x="22" y="446" font-size="13" font-weight="400" fill="#475970" text-anchor="start">待同步 · 已保留 1 次选择</text>
+<rect x="468" y="422" width="101" height="40" rx="7" fill="#FFFFFF" stroke="#74869A" stroke-width="1" />
+<text x="518.5" y="447.0" font-size="13" font-weight="600" fill="#17263A" text-anchor="middle">返回列表</text>
+</g>
+<text x="32" y="660" font-size="14" font-weight="400" fill="#475970" text-anchor="start">若选择过期，刷新最新状态；已在其他设备处理的冲突移出待处理列表。</text>
+</svg>

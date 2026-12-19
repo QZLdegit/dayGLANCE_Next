@@ -1,0 +1,26 @@
+SERVER-ACCESS.md
+.env*
+*credentials*
+*secret*
+*.pem
+*.key
+*.keystore
+*.jks
+local.properties
+private/
+data/
+*.sqlite*
+*.db*
+*.log
+node_modules/
+dist/
+build/
+coverage/
+*.png
+*.jpg
+*.webp
+*.bak
+*.tsbuildinfo
+
+# acceptance evidence (screenshots/JSON) stays local
+evidence/
